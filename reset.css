@@ -78,3 +78,37 @@ textarea:not([rows]) {
 :target {
   scroll-margin-block: 5ex;
 }
+
+body{
+  display: flex;
+  flex-direction: column;
+  background-color: #c3cfe2;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  
+}
+
+header{
+  display: flex;
+  flex-direction: column;
+  background-color: #667eea;
+  color: #f5f7fa;
+  text-align: center;
+  padding: 3rem;
+  gap: 11pt;
+}
+
+section{
+  background-color: #f5f7fa;
+  border-radius: 10px;
+}
+
+.linkin{
+  text-decoration: none;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+}
