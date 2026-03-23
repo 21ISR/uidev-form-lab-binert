@@ -101,7 +101,13 @@ header{
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
 }
-
+h1{
+  font-weight: 500;
+}
+h2{
+  font-weight: 200;
+  font-size: 14pt;
+}
 section{
   background-color: #fff;
   border-radius: 10px;
@@ -110,6 +116,7 @@ section{
 .linkin{
   text-decoration: none;
   font-weight: 400;
+  color: #667eea;
 }
 
 input {
@@ -128,7 +135,7 @@ fieldset{
 form{
   display: flex;
   flex-direction: column;
-  padding: 3rem 1.5rem;
+  padding: 4rem 2rem;
   gap: 2rem;
 }
 
@@ -146,7 +153,32 @@ form{
   justify-content: space-between;
 }
 
+.or{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-self: center;
+}
+
+.divider {
+  display: flex;
+  text-align: center;
+  color: #bbbcca;
+
+}
+
+.divider-line {
+  align-self: center;
+  height: 1px;
+  background-color: #000;
+  flex-grow: 1;
+  margin: 0 20px 0 20px;
+  background: #bbbcca;
+  width: 20rem;
+}
+
 svg {
+  margin: 2rem 0.7rem;
   border: 1px solid #dbdce6;
   background-color: #f5f7fa;
   padding: 15px;
@@ -157,6 +189,6 @@ svg {
 
 footer{
   display: flex;
-  flex-direction: column;
+  padding: 1rem 2rem 4rem;
   justify-content: center;
 }
