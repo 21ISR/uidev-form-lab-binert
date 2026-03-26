@@ -109,11 +109,12 @@ h2{
   font-size: 14pt;
 }
 section{
+  margin: 0 auto;
   background-color: #fff;
   border-radius: 10px;
 }
 
-.linkin{
+a{
   text-decoration: none;
   font-weight: 400;
   color: #667eea;
@@ -139,7 +140,7 @@ form{
   gap: 2rem;
 }
 
-.submit {
+button {
   background: linear-gradient(115deg, #667eea, #764ba2);
   padding: 2rem; 
   border: none;
@@ -185,6 +186,16 @@ svg {
   width: 60px;
   height: 60px;
   border-radius: 100%;
+}
+
+select{
+  padding: 1.5rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #dbdce6;
+}
+select:focus{
+  border: none;
 }
 
 footer{
